@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmitLog", "EmitLog\EmitLog.csproj", "{AEC7F0D8-847A-4100-B0AC-C13A3235C219}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReceiveLogs", "ReceiveLogs\ReceiveLogs.csproj", "{2751901E-528E-4871-BBDB-8FBC90F34B24}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Opgave2", "Opgave2", "{8CE40BAC-DD63-463E-BEDE-AA879753B09D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxaWebApi", "Opgave2\TaxaWebApi\TaxaWebApi.csproj", "{81B79490-1313-4077-9C69-0F8611C199B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEC7F0D8-847A-4100-B0AC-C13A3235C219}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEC7F0D8-847A-4100-B0AC-C13A3235C219}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEC7F0D8-847A-4100-B0AC-C13A3235C219}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEC7F0D8-847A-4100-B0AC-C13A3235C219}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2751901E-528E-4871-BBDB-8FBC90F34B24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2751901E-528E-4871-BBDB-8FBC90F34B24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2751901E-528E-4871-BBDB-8FBC90F34B24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2751901E-528E-4871-BBDB-8FBC90F34B24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81B79490-1313-4077-9C69-0F8611C199B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81B79490-1313-4077-9C69-0F8611C199B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81B79490-1313-4077-9C69-0F8611C199B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81B79490-1313-4077-9C69-0F8611C199B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{81B79490-1313-4077-9C69-0F8611C199B8} = {8CE40BAC-DD63-463E-BEDE-AA879753B09D}
+	EndGlobalSection
+EndGlobal
